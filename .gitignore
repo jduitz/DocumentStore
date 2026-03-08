@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Java compiled files
+*.class
+
+# IntelliJ
+.idea/
+*.iml
+
+# Build folders
+target/
+out/
+build/
+
+# Logs
+*.log
